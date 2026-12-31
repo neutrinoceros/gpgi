@@ -13,4 +13,10 @@ __all__ = [
     "ParticleSet",
 ]
 
-_IS_PY_LIB = find_spec("gpgi._lib").origin.endswith(".py")  # type: ignore [union-attr] # pyright: ignore [reportOptionalMemberAccess]
+
+_spec = find_spec("gpgi._lib")
+if _spec is None or _spec.origin is None:  # pragma: no cover
+    _IS_PY_LIB = None
+else:
+    _IS_PY_LIB = _spec.origin.endswith(".py")
+del _spec
