@@ -10,6 +10,10 @@ resolution-markers = [
     "python_full_version < '3.12' and sys_platform == 'ios'",
 ]
 
+[options]
+exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
+exclude-newer-span = "P7D"
+
 [manifest]
 constraints = [{ name = "meson", specifier = ">=1.5" }]
 
