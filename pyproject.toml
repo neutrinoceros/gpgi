@@ -110,6 +110,8 @@ constraint-dependencies = [
     "meson>=1.5",
 ]
 
+exclude-newer = "P7D"
+
 [tool.coverage.paths]
 source = [
     "/home/runner/work/gpgi", # Ubuntu
